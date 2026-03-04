@@ -1,21 +1,17 @@
 Package: my.package
 Title: This is my first R package
 Version: 0.0.0.9000
-Authors@R: 
-c(
-    person(given = "Evan",
-           family = "Johnson",
-           role = c("aut", "cre"),
-           email = "wevanjohnson@gmail.com",
-           comment = c(ORCID = "YOUR-ORCID-ID"))
-    Person (given = "Jennifer",
-	family = Robledo/Soldatich,
-	role = c("aut"))
-)
+Authors@R: c(
+  person(given = "Evan",
+         family = "Johnson",
+         role = c("aut", "cre"),
+         email = "wevanjohnson@gmail.com"),
+  person(given = "Jennifer",
+         family = "Soldatich",
+         role = c("aut"))
+ )
 Description: This is my new package to do addition, subtraction, and multiplication
 License: Artistic 2.0
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.0.0
-
-
+RoxygenNote: 7.3.3
